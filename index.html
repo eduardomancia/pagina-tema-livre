@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academia em Foco</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Academia em Foco</h1>
+    <nav><a href="#sobre">Sobre</a> <a href="#calculadora">Calculadora</a></nav>
+  </header>
+  <main>
+    <section id="sobre">
+      <h2>Sobre a musculação</h2>
+      <p>A musculação ajuda a desenvolver força e resistência.</p>
+      <img src="img/academia.jpg" alt="Halteres em um suporte de academia">
+      <ul>
+        <li>Faça aquecimento</li>
+        <li>Priorize a execução correta</li>
+        <li>Respeite o descanso</li>
+      </ul>
+    </section>
+    <section id="calculadora">
+      <h2>Volume de treino</h2>
+      <form id="formulario" novalidate>
+        <label for="series">Séries (1 a 10)</label>
+        <input type="number" id="series">
+        <label for="repeticoes">Repetições (1 a 50)</label>
+        <input type="number" id="repeticoes">
+        <label for="carga">Carga em kg (1 a 500)</label>
+        <input type="number" id="carga">
+        <button type="submit">Calcular</button>
+      </form>
+      <p id="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>Eduardo Mancia</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
